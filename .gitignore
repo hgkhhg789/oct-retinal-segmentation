@@ -1,0 +1,22 @@
+# Bỏ qua các môi trường ảo Python
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Bỏ qua Data và thư mục chứa ảnh
+datasets/
+processed_multi_dataset/
+*.npy
+*.npz
+
+# Bỏ qua Checkpoints (Trọng số model)
+checkpoints/
+*.pth
+*.pt
+*.onnx
+
+# Bỏ qua các file hệ thống và IDE
+.vscode/
+.idea/
+.DS_Store
